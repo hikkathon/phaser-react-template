@@ -1,4 +1,4 @@
-# Phaser + React Solitaire Game Template
+# Phaser + React Game Template
 
 Стартовый шаблон для создания игры на Phaser.js с использованием React для UI. Этот проект объединяет мощь игрового движка Phaser с современным React-интерфейсом.
 

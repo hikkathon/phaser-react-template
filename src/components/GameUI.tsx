@@ -47,7 +47,7 @@ const GameUI: React.FC = () => {
   return (
     <div className="game-ui">
       <div className='flex items-stretch gap-1 p-1'>
-        <Badge onClick={() => {
+        <Badge className='cursor-pointer' onClick={() => {
           const sumScore = gameState.score + 1;
           gameEvents.emit('scoreUpdate', sumScore);
         }}>
